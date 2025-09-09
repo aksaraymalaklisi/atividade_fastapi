@@ -14,17 +14,17 @@ API simples para cadastro e consulta de usuários, usando FastAPI, Motor (MongoD
 1. Clone o repositório e acesse a pasta do projeto:
 
    ```sh
-   git clone <repo-url>
-   cd atividade_extra_1
+   git clone https://github.com/aksaraymalaklisi/atividade_fastapi.git
+   cd atividade_fastapi
    ```
 
 2. Execute:
 
    ```sh
-   docker compose up --build
+   docker compose up
    ```
 
-3. Acesse a API em [http://localhost:8000](http://localhost:8000)
+3. Acesse a API em [http://localhost:8000/users](http://localhost:8000/users) (atualmente, não há rotas na raíz)
 4. Documentação automática: [http://localhost:8000/docs](http://localhost:8000/docs)
 
 ## Endpoints principais
@@ -59,7 +59,7 @@ API simples para cadastro e consulta de usuários, usando FastAPI, Motor (MongoD
    pip install -r requirements.txt
    ```
 
-2. Configure `.env` conforme exemplo acima.
+2. Configure a `.env`.
 3. Execute:
 
    ```sh
